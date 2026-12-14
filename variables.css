@@ -1,8 +1,9 @@
 :root {
 
   --header-height             : 5.5em;
+  /* --header-height             : 8.5em; */
 
-  --socials-icon-size-land    : 3em;
+  --socials-icon-size-land    : 2em;
   --socials-icon-size-port    : 3em;
   --socials-margin-land       : 0.2em;
   --socials-top-margin-land   : 0.5em;
@@ -15,5 +16,7 @@
 
   --footer-height             : 10em;
   --footer-margin-top         : 5em;
+
+  --headline-color            : #dbd9b1;
 
 }
